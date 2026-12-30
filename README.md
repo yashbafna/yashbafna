@@ -6,7 +6,7 @@ My research interests are deep learning, computational neuroscience, and reinfor
 
 I created [The Neural Equation](https://theneuralequation.com/) to teach computational neuroscience and AI through interactive experiments.
 
-Software Engineer at **PayPal | Georgia Tech** · M.S. in Computer Science with a specialization in Artificial Intelligence
+Software Engineer at **PayPal | Georgia Tech** · M.S. in Computer Science (AI)
 
 ## Research
 
