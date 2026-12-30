@@ -8,11 +8,11 @@ I created [The Neural Equation](https://theneuralequation.com/) to teach computa
 
 Software Engineer at **PayPal | Georgia Tech** · M.S. in Computer Science
 
-## How do neural networks recover from damage?
+## [Sparse Activation Recovery](https://github.com/yashbafna/sparse-activation-recovery)
 
-In [Sparse Activation Recovery](https://github.com/yashbafna/sparse-activation-recovery), I studied GPT-2 Small and Gemma 3 1B after zeroing selected activations. I kept the model weights frozen and trained just 184 parameters. In both models, most of the recovery carried over when I selected the adjustment sites using a different disruption and refitted their values.
+An experimental study of how frozen language models adapt after selected activations are disabled. Using GPT-2 Small and Gemma 3 1B, the experiments explore whether training just 184 parameters can partially restore model performance.
 
-[Reproduce the comparisons](https://github.com/yashbafna/sparse-activation-recovery/blob/main/REPRODUCIBILITY.md) · [Read my AI research notes](https://github.com/yashbafna/ai-research-notes)
+[Experimental code](https://github.com/yashbafna/sparse-activation-recovery) · [Reproduce the comparisons](https://github.com/yashbafna/sparse-activation-recovery/blob/main/REPRODUCIBILITY.md)
 
 ## Selected open-source pull requests
 
