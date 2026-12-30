@@ -8,7 +8,15 @@ I created [The Neural Equation](https://theneuralequation.com/) to teach computa
 
 Software Engineer at **PayPal | Georgia Tech** · M.S. in Computer Science
 
-## [Sparse Activation Recovery](https://github.com/yashbafna/sparse-activation-recovery)
+## Research
+
+**[Automated Boundary Detection of Breast Cancer in Ultrasound Images Using Watershed Algorithm](https://link.springer.com/chapter/10.1007/978-981-10-7386-1_61)**<br>
+First author · Springer · 2018
+
+Developed an image segmentation approach to automatically identify tumor boundaries in breast ultrasound images using the watershed algorithm.
+
+**[Sparse Activation Recovery](https://github.com/yashbafna/sparse-activation-recovery)**<br>
+2026
 
 An experimental study of how frozen language models adapt after selected activations are disabled. Using GPT-2 Small and Gemma 3 1B, the experiments explore whether training just 184 parameters can partially restore model performance.
 
