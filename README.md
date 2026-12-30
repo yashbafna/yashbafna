@@ -1,19 +1,14 @@
 # Yash Bafna
 
-I’m a software engineer working on Artificial Intelligence and distributed systems. I build [Routiq](https://github.com/yashbafna/routiq-feedback), a local-first LLM gateway.
+I’m a software engineer at PayPal working on AI and distributed systems. I build [Routiq](https://github.com/yashbafna/routiq-feedback), a local-first LLM gateway.
 
-My research interests are deep learning, computational neuroscience, and reinforcement learning.
+My research interests are deep learning, computational neuroscience, and reinforcement learning. I’m particularly interested in how biological and artificial neural networks learn, adapt, and recover from disruption.
 
-I created [The Neural Equation](https://theneuralequation.com/) to teach computational neuroscience and AI through interactive experiments.
+I created [The Neural Equation](https://theneuralequation.com/) to explore these ideas through interactive experiments.
 
 Software Engineer at **PayPal | Georgia Tech** · M.S. in Computer Science (AI)
 
 ## Research
-
-**[Automated Boundary Detection of Breast Cancer in Ultrasound Images Using Watershed Algorithm](https://link.springer.com/chapter/10.1007/978-981-10-7386-1_61)**<br>
-First author · Springer · 2018
-
-Developed an image segmentation approach to automatically identify tumor boundaries in breast ultrasound images using the watershed algorithm.
 
 **[Sparse Activation Recovery](https://github.com/yashbafna/sparse-activation-recovery)**<br>
 2026
@@ -21,6 +16,11 @@ Developed an image segmentation approach to automatically identify tumor boundar
 An experimental study of how frozen language models adapt after selected activations are disabled. Using GPT-2 Small and Gemma 3 1B, the experiments explore whether training just 184 parameters can partially restore model performance.
 
 [Experimental code](https://github.com/yashbafna/sparse-activation-recovery) · [Reproduce the comparisons](https://github.com/yashbafna/sparse-activation-recovery/blob/main/REPRODUCIBILITY.md)
+
+**[Automated Boundary Detection of Breast Cancer in Ultrasound Images Using Watershed Algorithm](https://link.springer.com/chapter/10.1007/978-981-10-7386-1_61)**<br>
+First author · Springer · 2018
+
+Developed an image segmentation approach to automatically identify tumor boundaries in breast ultrasound images using the watershed algorithm.
 
 ## Selected open-source pull requests
 
